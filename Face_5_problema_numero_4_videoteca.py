@@ -2,7 +2,7 @@
 # En este proyecto la idea es hacer una matrix que contengan videos de una videoteca
 # donde estan los datos nombre de la pelicula,anio,clasificacion, genero, con el fin 
 # de poder filtrar sobre 2 condiciones la primera es que tenga clasificacion mayor a 
-# 8 y videos relativamente nuevos de 2020 en adelante con el 
+# o igual a8 y videos relativamente nuevos de 2020 en adelante con el 
 # fin de contar y mostrar los videos que cumplen con la condicion. 
 
 matrix=[["Interestelar",2014,9.0,"Ciencia ficcion"],["Dune",2021,8.0,"Ciencia ficcion"],
